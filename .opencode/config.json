@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "context7": {
+        "type": "npm",
+        "package": "@anthropic/context7-mcp"
+      },
+      "web-search": {
+        "type": "npm",
+        "package": "@anthropic/web-search-mcp"
+      }
+    }
+  }
+}
