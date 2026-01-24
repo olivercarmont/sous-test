@@ -4,6 +4,10 @@
   "type": "module",
   "main": "index.ts",
   "scripts": {
-    "test": "echo \"No tests yet\""
+    "test": "npx tsc && cd dist && node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
   }
 }
