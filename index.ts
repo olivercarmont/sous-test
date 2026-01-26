@@ -8,4 +8,8 @@ export function subtract(a: number, b: number): number {
   return a - b;
 }
 
+export function alertHi(): void {
+  alert('hi');
+}
+
 // TODO: Add multiply and divide functions
