@@ -5,5 +5,23 @@
   "main": "index.ts",
   "scripts": {
     "test": "echo \"No tests yet\""
+  },
+  "description": "A simple test repository for sous-linear automation.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olivercarmont/sous-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/olivercarmont/sous-test/issues"
+  },
+  "homepage": "https://github.com/olivercarmont/sous-test#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
   }
 }
